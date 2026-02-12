@@ -1,0 +1,119 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #7a5e0d4a 0%, #020c4600 100%);
+    margin: 0;
+    padding: 20px;
+    color: #4b652082;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    color: rgba(233, 198, 23, 0.832);
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.left-panel, .right-panel {
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    height: 100%; 
+}
+
+h2 {
+    color:#5a67d8;
+    margin-top: 0;
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 10px;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    color: rgb(2, 53, 67);
+    background: #573b89;;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.event-container {
+    min-height: 200px;
+}
+
+.event-item {
+    background: #f7fafc;
+    border-left: 5px solid #94337d;;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.event-item h3 { margin: 0 0 5px 0; }
+
+.delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #feb2b2;
+    color: #0d6a5c;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    padding: 0;
+}
+
+.demo-section {
+    max-width: 1200px;
+    margin: 20px auto;
+}
+.key-box {
+    background: #8d352747;
+    padding: 15px;
+    border: 1px solid #456d44;
+    border-radius: 6px;
+}
